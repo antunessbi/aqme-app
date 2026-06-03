@@ -1,13 +1,117 @@
-body {
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  box-sizing: border-box;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  background-color: #faf9f7;
+  color: #1a1a1a;
+  font-family: 'Roboto', sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: 'Inter', sans-serif !important;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif !important;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.min-h-screen { min-height: 100vh; }
+.bg-background { background-color: #faf9f7; }
+.text-foreground { color: #1a1a1a; }
+.text-muted-foreground { color: #6b6b6b; }
+.border-border { border-color: #e0ddd8; }
+.bg-card { background-color: #f5f3f0; }
+.bg-secondary { background-color: #f0ede8; }
+.bg-accent { background-color: #1a1a1a; }
+.bg-primary { background-color: #1a1a1a; }
+.text-primary-foreground { color: #faf9f7; }
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.flex-col { flex-direction: column; }
+.w-full { width: 100%; }
+.max-w-2xl { max-width: 42rem; }
+.space-y-8 > * + * { margin-top: 2rem; }
+.space-y-10 > * + * { margin-top: 2.5rem; }
+.space-y-4 > * + * { margin-top: 1rem; }
+.space-y-3 > * + * { margin-top: 0.75rem; }
+.space-y-1 > * + * { margin-top: 0.25rem; }
+.gap-4 { gap: 1rem; }
+.gap-3 { gap: 0.75rem; }
+.px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+.py-12 { padding-top: 3rem; padding-bottom: 3rem; }
+.px-8 { padding-left: 2rem; padding-right: 2rem; }
+.py-3\.5 { padding-top: 0.875rem; padding-bottom: 0.875rem; }
+.px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+.pt-10 { padding-top: 2.5rem; }
+.text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+.text-5xl { font-size: 3rem; line-height: 1; }
+.text-2xl { font-size: 1.5rem; line-height: 2rem; }
+.text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+.text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+.text-base { font-size: 1rem; line-height: 1.5rem; }
+.text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+.font-medium { font-weight: 500; }
+.font-display { font-weight: 400; }
+.leading-tight { line-height: 1.25; }
+.leading-snug { line-height: 1.375; }
+.leading-relaxed { line-height: 1.625; }
+.tracking-tight { letter-spacing: -0.025em; }
+.tracking-wide { letter-spacing: 0.025em; }
+.uppercase { text-transform: uppercase; }
+.italic { font-style: italic; }
+.underline { text-decoration: underline; }
+.underline-offset-4 { text-underline-offset: 4px; }
+.rounded-lg { border-radius: 0.5rem; }
+.rounded-full { border-radius: 9999px; }
+.border { border-width: 1px; border-style: solid; }
+.border-t { border-top-width: 1px; border-top-style: solid; border-color: #e0ddd8; }
+.overflow-hidden { overflow: hidden; }
+.h-full { height: 100%; }
+.h-0\.5 { height: 0.125rem; }
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.inline-block { display: inline-block; }
+.transition-opacity { transition: opacity 0.2s; }
+.transition-colors { transition: color 0.2s; }
+.transition-all { transition: all 0.2s; }
+.hover\:opacity-90:hover { opacity: 0.9; }
+.hover\:text-foreground:hover { color: #1a1a1a; }
+.hover\:border-accent:hover { border-color: #1a1a1a; }
+.hover\:bg-secondary:hover { background-color: #f0ede8; }
+
+@media (min-width: 768px) {
+  .md\:text-5xl { font-size: 3rem; line-height: 1; }
+  .md\:text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+}
+a.inline-block {
+  text-decoration: none !important;
+  padding: 0.75rem 2rem !important;
+  width: auto !important;
+  display: inline-block !important;
+}
+
+.flex-col {
+  align-items: flex-start !important;
+}
+
+button.underline {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  cursor: pointer;
 }
